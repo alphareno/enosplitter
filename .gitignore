@@ -1,0 +1,10 @@
+﻿
+# Auto-ignored for GitHub migration
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
+__pycache__/
+
